@@ -1,0 +1,14 @@
+一、阅读课程文件下的《软件安装指南.docx》，跟随指引安装如下工具：
+1、AI编程后端语言：Python
+2、编程IDE(二选一)：
+      - vscode
+      - pycharm(详见录播课)
+3、强大的web编程工具：nodejs的安装
+4、强大的Python虚拟环境管理工具：Anaconda
+二、阅读《Cursor的安装.docx》安装AI编程工具Cursor，完成：
+(1) github账号的注册
+(2) 在你的本地电脑上能打开Cursor编辑器
+三、阅读《代码管理工具git.docx》
+1、安装成功git，成功标准：
+命令行输入：git --version能显示版本
+提交代码直播时候会讲，可以先不看
